@@ -1,0 +1,18 @@
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Week 1\CGP\CGP\bin\Debug\CGP.exe.config
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Week 1\CGP\CGP\bin\Debug\CGP.exe
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Week 1\CGP\CGP\bin\Debug\CGP.pdb
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Week 1\CGP\CGP\obj\Debug\CGP.csproj.AssemblyReference.cache
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Week 1\CGP\CGP\obj\Debug\CGP.Properties.Resources.resources
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Week 1\CGP\CGP\obj\Debug\CGP.csproj.GenerateResource.cache
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Week 1\CGP\CGP\obj\Debug\CGP.csproj.CoreCompileInputs.cache
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Week 1\CGP\CGP\obj\Debug\CGP.exe
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Week 1\CGP\CGP\obj\Debug\CGP.pdb
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Portfolio\CircleAndSquare\CGP\bin\Debug\CGP.exe.config
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Portfolio\CircleAndSquare\CGP\bin\Debug\CGP.exe
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Portfolio\CircleAndSquare\CGP\bin\Debug\CGP.pdb
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Portfolio\CircleAndSquare\CGP\obj\Debug\CGP.csproj.AssemblyReference.cache
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Portfolio\CircleAndSquare\CGP\obj\Debug\CGP.Properties.Resources.resources
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Portfolio\CircleAndSquare\CGP\obj\Debug\CGP.csproj.GenerateResource.cache
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Portfolio\CircleAndSquare\CGP\obj\Debug\CGP.csproj.CoreCompileInputs.cache
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Portfolio\CircleAndSquare\CGP\obj\Debug\CGP.exe
+C:\Users\kaiow\OneDrive - Anglia Ruskin University\Year 3\Computer Graphics Programming\Portfolio\CircleAndSquare\CGP\obj\Debug\CGP.pdb
